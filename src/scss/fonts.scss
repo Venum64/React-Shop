@@ -1,0 +1,9 @@
+$OpenSans: ("Light", 300), ("Regular", 400), ("SemiBold", 600), ("Bold", 700);
+
+@each $name, $weight in $OpenSans {
+  @font-face {
+    font-family: "Open Sans";
+    src: url("../assets/fonts/OpenSans-#{$name}.ttf");
+    font-weight: $weight;
+  }
+}
